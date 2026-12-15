@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RaptorUtils.Aspire.Hosting.PostgreSQL.csproj" />
+  <Project Path="../Aspire.Hosting/RaptorUtils.Aspire.Hosting.csproj" />
+  <Project Path="../../Core/RaptorUtils.Core.csproj" />
+</Solution>

@@ -6,6 +6,7 @@
     <File Path="nuget.config" />
   </Folder>
   <Project Path="Aspire/Aspire.Hosting.JavaScript/RaptorUtils.Aspire.Hosting.JavaScript.csproj" />
+  <Project Path="Aspire/Aspire.Hosting.PostgreSQL/RaptorUtils.Aspire.Hosting.PostgreSQL.csproj" />
   <Project Path="Aspire/Aspire.Hosting/RaptorUtils.Aspire.Hosting.csproj" />
   <Project Path="AspNet/Core/RaptorUtils.AspNet.csproj" />
   <Project Path="AspNet/EntityFramework/RaptorUtils.AspNet.EntityFramework.csproj" />
