@@ -57,4 +57,18 @@ public static class ResourceBuilderExtensions
             .WithReference(dependency, connectionName)
             .WaitFor(dependency);
     }
+
+    /// <summary>
+    /// Removes hidden annotations from a resource.
+    /// </summary>
+    /// <typeparam name="T">The resource type.</typeparam>
+    /// <param name="builder">The resource builder.</param>
+    /// <returns>The <see cref="IResourceBuilder{T}"/>.</returns>
+    public static IResourceBuilder<T> WithoutHidden<T>(
+        this IResourceBuilder<T> builder)
+        where T : IResource
+    {
+        builder.Resource.Annotations.RemoveAll(a => a is HiddenAnnotation);
+        return builder;
+    }
 }

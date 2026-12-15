@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\RaptorUtils.Core.csproj" />
+    <ProjectReference Include="..\Aspire.Hosting\RaptorUtils.Aspire.Hosting.csproj" />
+  </ItemGroup>
+
+</Project>
